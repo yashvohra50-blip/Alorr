@@ -1,14 +1,7 @@
-# ELORA — interactive perfume cabinet prototype
+# ELORA — local website prototype
 
-A no-build static prototype. Open `index.html` in a modern browser.
+Open `index.html` in a modern browser. Keep `styles.css` and `app.js` in the same folder.
 
-## Included
-- Expanding brand intro
-- Front-facing cabinet with double doors that open outward
-- Five selectable perfume placeholders
-- Product detail overlay and add-to-bag interaction
-- Collection grid
-- Responsive layout
+This build includes the opening cabinet, a more sculptural asymmetric signature bottle treatment, selectable fragrance placeholders, product details, add-to-bag interaction, and the first four-chapter fragrance-making story section.
 
-## Next development stage
-Replace placeholder product identities and CSS-drawn bottle artwork with approved brand assets, then add the bidirectional scroll-driven product storytelling chapters.
+Product names are intentionally placeholders until the Elora collection names are chosen.
