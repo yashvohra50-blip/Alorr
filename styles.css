@@ -298,3 +298,80 @@
   }
 }
 
+
+
+/* CLASSIC ARCH — cabinet silhouette and proportions only */
+.cabinet-stage{
+  width:min(590px,86vw);
+  height:clamp(430px,62vw,570px);
+  perspective:1600px;
+}
+.cabinet{
+  inset:4% 5% 2%;
+  padding:12% 5% 5%;
+  border:6px solid #3b2112;
+  border-top-width:8px;
+  border-radius:49% 49% 2px 2px / 22% 22% 2px 2px;
+  background:
+    linear-gradient(90deg,#100804 0%,#59371f 5%,#24140c 12%,#1a0e08 50%,#24140c 88%,#59371f 95%,#100804 100%);
+  box-shadow:0 28px 55px #000,inset 0 0 0 2px #b17d49,inset 0 0 42px #050302;
+}
+.cabinet:before{
+  inset:10px;
+  border:1px solid rgba(218,177,119,.62);
+  border-radius:49% 49% 0 0 / 22% 22% 0 0;
+}
+.cabinet-crown{
+  left:-15px;right:-15px;top:-13px;height:25px;
+  border-radius:50% 50% 0 0 / 100% 100% 0 0;
+}
+.cabinet-crown:after{
+  content:"✿";
+  position:absolute;
+  left:50%;top:50%;
+  transform:translate(-50%,-54%);
+  color:#f0d2a0;
+  font:23px 'Cormorant Garamond',serif;
+  text-shadow:0 0 9px rgba(240,195,126,.55);
+}
+.cabinet-interior{
+  border-radius:50% 50% 0 0 / 18% 18% 0 0;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(255,196,121,.46),transparent 48%),
+    linear-gradient(90deg,#170c07,#4c2b18 16%,#24150d 50%,#4c2b18 84%,#170c07);
+  box-shadow:inset 0 0 55px #000,inset 0 0 0 1px rgba(222,171,111,.25);
+}
+.back-panel{
+  inset:0 8%;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 9%,rgba(226,176,113,.075) 9.2% 9.6%,transparent 9.8% 18%),
+    radial-gradient(ellipse at 50% 20%,rgba(255,205,139,.4),transparent 58%),
+    linear-gradient(90deg,rgba(0,0,0,.48),transparent 30%,rgba(0,0,0,.25));
+}
+.shelf{left:5%;right:5%;height:10px}
+.shelf-top{top:57%}
+.shelf-bottom{bottom:8%}
+.bottles{inset:17% 8% 12%}
+.door{
+  top:7%;bottom:1%;width:50%;
+  border-radius:0;
+  background:
+    linear-gradient(90deg,rgba(255,255,255,.10),transparent 10%,rgba(0,0,0,.18) 48%,transparent 90%,rgba(255,255,255,.08)),
+    linear-gradient(90deg,#170c07,#69452a 9%,#321d11 22%,#24140c 75%,#684328 94%,#170c07);
+}
+.door-inset{
+  inset:4% 7% 4%;
+  border-radius:0;
+}
+.door-panel{
+  inset:5% 7% 5%;
+  border-radius:0;
+}
+.cabinet-base{
+  left:-15px;right:-15px;bottom:-15px;height:22px;
+}
+@media(max-width:700px){
+  .cabinet-stage{width:min(430px,94vw);height:440px}
+  .cabinet{inset:5% 2% 2%;padding:15% 3% 5%}
+  .bottles{inset:20% 4% 12%}
+}
