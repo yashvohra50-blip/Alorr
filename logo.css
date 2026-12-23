@@ -1,0 +1,44 @@
+/* ELORA — sculpted wordmark identity */
+:root { --elora-metal: #c5a273; }
+.intro-mark { display: none !important; }
+.intro-word,
+.wordmark,
+.footer-logo {
+  color: transparent !important;
+  background: url('elora-wordmark.svg') center / contain no-repeat;
+  letter-spacing: 0 !important;
+  padding: 0 !important;
+  text-indent: -9999px;
+  overflow: hidden;
+  display: block;
+  flex: none;
+}
+.intro-word {
+  width: min(560px, 76vw);
+  height: clamp(82px, 13vw, 150px);
+  animation: sculptedReveal 1.65s cubic-bezier(.2,.7,.2,1) both !important;
+}
+.wordmark {
+  width: 142px;
+  height: 32px;
+  background-position: left center;
+}
+.wordmark span { display: none; }
+.footer-logo {
+  width: 130px;
+  height: 28px;
+  background-position: left center;
+}
+.intro-sub { margin-top: 18px !important; }
+@keyframes sculptedReveal {
+  from { opacity: 0; clip-path: inset(0 50% 0 50%); transform: translateY(7px); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+}
+@media (max-width: 700px) {
+  .wordmark { width: 116px; height: 27px; }
+  .footer-logo { width: 112px; height: 24px; }
+  .intro-word { width: 82vw; height: 86px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-word { animation: none !important; }
+}
