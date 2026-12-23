@@ -375,3 +375,18 @@
   .cabinet{inset:5% 2% 2%;padding:15% 3% 5%}
   .bottles{inset:20% 4% 12%}
 }
+
+
+/* CLASSIC ARCH — 3D cabinet replacement only */
+.cabinet-stage{
+  width:min(650px,92vw);
+  height:clamp(470px,66vw,650px);
+  perspective:none;
+}
+.cabinet-stage .cabinet{visibility:hidden;pointer-events:none}
+.cabinet-stage .cabinet-glow{inset:8% 8% 0;filter:blur(78px);background:rgba(197,128,62,.27)}
+.cabinet-3d{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:4;cursor:default}
+.cabinet-stage:has(.cabinet-3d){isolation:isolate}
+@media(max-width:700px){
+  .cabinet-stage{width:min(480px,98vw);height:490px}
+}
