@@ -22,9 +22,11 @@
     <a class="wordmark" href="#top" aria-label="Elora home">ELORA<span>®</span></a>
     <div class="top-actions">
       <button class="cart-button" id="cartButton" aria-label="Shopping bag"><span class="bag-icon">▱</span><span class="cart-count" id="cartCount">0</span></button>
-      <button class="close-button" id="closeCabinet">Close cabinet <span>×</span></button>
+      <button class="close-button" id="closeCabinet" aria-expanded="false">Close cabinet <span>×</span></button>
     </div>
   </header>
+
+  <aside class="bag-panel" id="bagPanel" aria-label="Your shopping bag" aria-hidden="true"><div class="bag-panel-head"><span>YOUR SELECTION</span><button id="bagPanelClose" aria-label="Close bag">×</button></div><div class="bag-items" id="bagItems"><p class="bag-empty">Your bag is waiting for its first fragrance.</p></div><div class="bag-panel-foot"><span id="bagSummary">0 items</span><span id="bagTotal">₹0</span></div></aside>
 
   <main id="top">
     <section class="hero" id="hero">
