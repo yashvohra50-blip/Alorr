@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b08" />
+  <title>ELORA — The Art of Scent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Elora introduction">
+    <div class="intro-mark">✳</div>
+    <div class="intro-word">ELORA</div>
+    <div class="intro-sub">F R A G R A N C E S</div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Elora home">ELORA<span>®</span></a>
+    <div class="top-actions">
+      <button class="cart-button" id="cartButton" aria-label="Shopping bag"><span class="bag-icon">▱</span><span class="cart-count" id="cartCount">0</span></button>
+      <button class="close-button" id="closeCabinet">Close cabinet <span>×</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE HOUSE OF ELORA</p>
+        <h1>A world of scent,<br><em>waiting to be discovered.</em></h1>
+        <p class="hero-note">Enter the cabinet. Find the fragrance that feels like you.</p>
+      </div>
+
+      <div class="cabinet-stage" id="cabinetStage">
+        <div class="cabinet-glow"></div>
+        <div class="cabinet">
+          <div class="cabinet-crown"></div>
+          <div class="cabinet-interior">
+            <div class="back-panel"></div>
+            <div class="top-light"></div>
+            <div class="shelf shelf-top"></div>
+            <div class="shelf shelf-bottom"></div>
+            <div class="bottles" id="bottles">
+              <button class="bottle-wrap" data-product="0" aria-label="Explore perfume one"><span class="bottle bottle-amber"><i></i></span><span class="bottle-name">No. 01</span></button>
+              <button class="bottle-wrap" data-product="1" aria-label="Explore perfume two"><span class="bottle bottle-smoke"><i></i></span><span class="bottle-name">No. 02</span></button>
+              <button class="bottle-wrap featured" data-product="2" aria-label="Explore perfume three"><span class="bottle bottle-clear"><i></i></span><span class="bottle-name">No. 03</span></button>
+              <button class="bottle-wrap" data-product="3" aria-label="Explore perfume four"><span class="bottle bottle-rose"><i></i></span><span class="bottle-name">No. 04</span></button>
+              <button class="bottle-wrap" data-product="4" aria-label="Explore perfume five"><span class="bottle bottle-dark"><i></i></span><span class="bottle-name">No. 05</span></button>
+            </div>
+            <div class="cabinet-plinth"></div>
+          </div>
+          <div class="door door-left"><div class="door-inset"><div class="door-panel"></div><div class="door-handle"></div></div></div>
+          <div class="door door-right"><div class="door-inset"><div class="door-panel"></div><div class="door-handle"></div></div></div>
+          <div class="cabinet-base"></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span class="side-note">CRAFTED TO BE REMEMBERED</span>
+        <button class="discover-button" id="discoverButton"><span>DISCOVER THE COLLECTION</span><b>↓</b></button>
+        <span class="side-note right-note">SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading"><p class="eyebrow">THE ELORA COLLECTION</p><h2>Find your <em>signature.</em></h2><p>Five expressions. Five different worlds.</p></div>
+      <div class="collection-grid" id="collectionGrid"></div>
+    </section>
+    <footer><span class="footer-logo">ELORA</span><span>THE ART OF SCENT</span><span>© 2026 ELORA FRAGRANCES</span></footer>
+  </main>
+
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="product-card">
+      <button class="modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <div class="product-visual" id="productVisual"><div class="large-bottle"><span></span></div></div>
+      <div class="product-info"><p class="eyebrow" id="productNumber">ELORA — NO. 03</p><h2 id="productName">Serein</h2><p class="product-description" id="productDescription">A quiet warmth, softened by light.</p><div class="product-meta"><span id="productNotes">Amber · Iris · Woods</span><strong id="productPrice">₹4,800</strong></div><button class="add-button" id="addToCart">ADD TO BAG <span>＋</span></button><p class="story-hint">THE STORY OF THIS SCENT COMES NEXT</p></div>
+    </article>
+  </div>
+  <div class="toast" id="toast">Added to your bag</div>
+  <script src="app.js"></script>
+</body>
+</html>
