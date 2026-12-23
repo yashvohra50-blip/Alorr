@@ -1,7 +1,13 @@
-# ELORA — local website prototype
+# ELORA — V3
+A static luxury fragrance website prototype.
 
-Open `index.html` in a modern browser. Keep `styles.css` and `app.js` in the same folder.
+## Files
+- `index.html` — page structure
+- `styles.css` — cabinet, responsive layout and immersive story scene
+- `app.js` — product selection, cart interactions and story chapter controls
 
-This build includes the opening cabinet, a more sculptural asymmetric signature bottle treatment, selectable fragrance placeholders, product details, add-to-bag interaction, and the first four-chapter fragrance-making story section.
+## Preview
+Open `index.html` in a browser. Keep all three files in the same folder.
 
-Product names are intentionally placeholders until the Elora collection names are chosen.
+## GitHub Pages
+Upload/replace `index.html`, `styles.css`, and `app.js` in the repository root, then commit the changes. GitHub Pages will redeploy automatically.
