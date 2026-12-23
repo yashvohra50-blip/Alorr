@@ -57,3 +57,187 @@
 @keyframes grainDrift{0%{transform:translate(0,0)}100%{transform:translate(2%,1%)}}
 @media(max-width:800px){.story-shell{grid-template-columns:1fr}.story-visual{min-height:62vh}.story-rail{min-height:auto;padding:38px 25px}.object-main{width:62vw;height:52vh}.object-small{width:115px;height:170px}.story-rail h2{font-size:48px}.rail-footer{margin-top:35px}.story-steps{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){.scene-grain,.object-main,.object-small,.scene-orbit{animation:none!important}}
+
+
+/* ==========================================================
+   ELORA SIGNATURE UPDATE — CLASSIC ARCH CABINET + SCULPTURAL
+   BOTTLE. Keeps the existing product/story/cart interactions.
+   ========================================================== */
+.cabinet-stage{
+  width:min(900px,90vw);
+  height:clamp(350px,47vw,520px);
+  perspective:1600px;
+}
+.cabinet{
+  inset:3% 5% 1%;
+  padding:9% 5.5% 4%;
+  border:5px solid #55331d;
+  border-top-width:7px;
+  border-radius:48% 48% 2px 2px / 19% 19% 2px 2px;
+  background:
+    linear-gradient(90deg,#120905 0%,#684328 5%,#24140c 12%,#1a0e08 50%,#24140c 88%,#684328 95%,#120905 100%);
+  box-shadow:0 28px 55px #000,inset 0 0 0 2px #bd8c55,inset 0 0 42px #050302;
+}
+.cabinet:before{
+  inset:10px;
+  border:1px solid rgba(218,177,119,.62);
+  border-radius:48% 48% 0 0 / 19% 19% 0 0;
+}
+.cabinet-crown{
+  left:-15px;right:-15px;top:-12px;height:24px;
+  border-radius:50% 50% 0 0 / 100% 100% 0 0;
+  background:linear-gradient(180deg,#d0a16a 0%,#4a2b18 22%,#1d1009 58%,#b17b48 75%,#2a170d 100%);
+  border:1px solid #d1a06a;
+  box-shadow:0 7px 18px #000,0 0 18px rgba(214,163,103,.18);
+}
+.cabinet-interior{
+  border-radius:50% 50% 0 0 / 15% 15% 0 0;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(255,196,121,.42),transparent 48%),
+    linear-gradient(90deg,#170c07,#4c2b18 16%,#24150d 50%,#4c2b18 84%,#170c07);
+  box-shadow:inset 0 0 55px #000,inset 0 0 0 1px rgba(222,171,111,.25);
+}
+.back-panel{
+  inset:0 8%;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 18%,rgba(226,176,113,.07) 18.2% 18.5%,transparent 18.7% 36%),
+    radial-gradient(ellipse at 50% 20%,rgba(255,205,139,.38),transparent 58%),
+    linear-gradient(90deg,rgba(0,0,0,.48),transparent 30%,rgba(0,0,0,.25));
+  border-left:1px solid rgba(214,166,106,.42);
+  border-right:1px solid rgba(214,166,106,.42);
+}
+.top-light{
+  top:3%;left:18%;right:18%;height:4px;
+  background:#ffe0ad;
+  box-shadow:0 0 12px 5px rgba(255,190,112,.72),0 0 34px rgba(255,171,88,.35);
+}
+.shelf{
+  left:4%;right:4%;height:11px;
+  background:linear-gradient(#e0b77e 0%,#80522e 20%,#321c10 70%,#120905 100%);
+  border-top:1px solid #f0c68d;
+  box-shadow:0 9px 18px rgba(0,0,0,.78),0 0 12px rgba(236,176,104,.16);
+}
+.shelf-top{top:61%}
+.shelf-bottom{bottom:5%}
+.cabinet-plinth{
+  height:6%;
+  background:linear-gradient(#a87543,#462816 35%,#170b06);
+  border-top:1px solid #d1a16b;
+}
+.door{
+  top:1%;bottom:0;width:50%;
+  border:3px solid #a97847;
+  border-radius:100% 100% 0 0 / 24% 24% 0 0;
+  background:
+    linear-gradient(90deg,rgba(255,255,255,.12),transparent 9%,rgba(0,0,0,.14) 48%,transparent 90%,rgba(255,255,255,.08)),
+    linear-gradient(90deg,#170c07,#69452a 9%,#321d11 22%,#24140c 75%,#684328 94%,#170c07);
+  box-shadow:inset 0 0 0 2px rgba(230,190,133,.45),inset 0 0 0 8px rgba(0,0,0,.32),inset 0 0 28px #080402,0 0 8px #090503;
+  overflow:hidden;
+}
+.door-inset{
+  inset:5% 7% 4%;
+  border:1px solid rgba(226,183,125,.78);
+  border-radius:100% 100% 0 0 / 22% 22% 0 0;
+  box-shadow:inset 0 0 0 5px rgba(0,0,0,.24),inset 0 0 22px #0b0603;
+}
+.door-panel{
+  inset:8% 8% 7%;
+  border:1px solid rgba(218,171,111,.62);
+  border-radius:100% 100% 0 0 / 21% 21% 0 0;
+  background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.015) 35%,rgba(0,0,0,.24));
+  box-shadow:inset 0 0 0 5px rgba(0,0,0,.2),inset 0 0 22px rgba(255,197,128,.08);
+}
+.door-panel:after{
+  content:'✳';top:40%;
+  color:rgba(228,187,129,.48);
+  font-size:39px;
+  text-shadow:0 0 12px rgba(221,170,103,.2);
+}
+.door-handle{
+  top:48%;width:6px;height:54px;
+  background:linear-gradient(90deg,#4b2c17,#d5a76d 30%,#f0d09a 48%,#80542f 78%,#3a2112);
+  box-shadow:0 0 7px #000,0 0 8px rgba(228,177,109,.22);
+}
+.cabinet-base{
+  left:-15px;right:-15px;bottom:-15px;height:20px;
+  background:linear-gradient(#d0a06a,#70482b 24%,#29170d 60%,#100804);
+  border:1px solid #b9844e;
+  box-shadow:0 16px 24px #000;
+}
+
+/* One consistent Elora bottle silhouette across cabinet, cards and detail view. */
+.bottle{
+  width:66%;height:66%;
+  border:1px solid rgba(244,213,169,.9);
+  border-radius:34% 17% 24% 19% / 18% 13% 13% 12%;
+  clip-path:polygon(18% 0,76% 3%,89% 12%,92% 27%,100% 42%,96% 82%,84% 96%,61% 100%,24% 96%,8% 86%,2% 66%,6% 45%,12% 28%,10% 13%);
+  background:linear-gradient(100deg,rgba(255,255,255,.5),rgba(194,128,64,.62) 18%,rgba(75,37,18,.86) 65%,rgba(255,224,177,.35));
+  box-shadow:inset 7px 0 12px rgba(255,255,255,.25),inset -8px 0 12px rgba(0,0,0,.48),0 10px 18px #090503;
+}
+.bottle:before{
+  top:-20%;left:35%;width:35%;height:21%;
+  background:linear-gradient(100deg,#563619,#c59659 22%,#f1d5a0 47%,#a97840 72%,#3a2111);
+  border:1px solid #e0b777;
+  clip-path:polygon(23% 0,78% 0,100% 20%,88% 76%,69% 100%,26% 93%,0 62%,9% 19%);
+  box-shadow:0 0 12px rgba(223,180,116,.38);
+}
+.bottle:after{
+  top:-31%;left:38%;width:30%;height:14%;
+  background:linear-gradient(100deg,#4c2e17,#d8b174 35%,#f6dfad 50%,#65401f);
+  border-radius:35% 45% 24% 24%;
+  transform:rotate(-11deg) skewY(-5deg);
+  box-shadow:0 0 10px rgba(223,180,116,.35);
+}
+.bottle i{
+  left:13%;right:11%;top:39%;height:27%;
+  border:1px solid rgba(239,208,160,.72);
+  background:linear-gradient(120deg,rgba(255,255,255,.08),rgba(12,7,4,.52));
+  clip-path:polygon(8% 0,100% 8%,90% 100%,0 88%);
+}
+.bottle i:after{content:'ELORA';font:9px 'Cormorant Garamond';letter-spacing:.18em;color:rgba(245,220,181,.9)}
+.bottle-amber{background:linear-gradient(100deg,#f0c17b,#a85e2b 22%,#4b210e 68%,#e1ad67)}
+.bottle-smoke{background:linear-gradient(100deg,#c1a17a,#44352b 24%,#17100c 72%,#b18a5d)}
+.bottle-clear{background:linear-gradient(100deg,rgba(255,255,255,.62),rgba(190,148,96,.34) 28%,rgba(255,255,255,.14) 75%,rgba(255,255,255,.5));}
+.bottle-rose{background:linear-gradient(100deg,#f5c9ad,#b86f61 24%,#5c2e2b 70%,#edbda4)}
+.bottle-dark{background:linear-gradient(100deg,#c19a65,#392319 24%,#100906 72%,#b28a55)}
+.large-bottle{
+  width:150px;height:250px;
+  border:1px solid #e2bd83;
+  border-radius:34% 17% 24% 19% / 18% 13% 13% 12%;
+  clip-path:polygon(18% 0,76% 3%,89% 12%,92% 27%,100% 42%,96% 82%,84% 96%,61% 100%,24% 96%,8% 86%,2% 66%,6% 45%,12% 28%,10% 13%);
+  background:linear-gradient(100deg,rgba(255,255,255,.52),rgba(194,128,64,.58) 18%,rgba(75,37,18,.86) 65%,rgba(255,224,177,.35));
+  box-shadow:inset 12px 0 18px rgba(255,255,255,.16),inset -10px 0 14px rgba(0,0,0,.48),0 22px 42px #080402;
+}
+.large-bottle:before{
+  top:-43px;left:44px;width:64px;height:48px;
+  background:linear-gradient(100deg,#563619,#c59659 22%,#f1d5a0 47%,#a97840 72%,#3a2111);
+  border:1px solid #e0b777;
+  clip-path:polygon(23% 0,78% 0,100% 20%,88% 76%,69% 100%,26% 93%,0 62%,9% 19%);
+}
+.large-bottle:after{
+  content:'ELORA';top:48%;left:0;right:0;
+  font:14px 'Cormorant Garamond';letter-spacing:.22em;color:#f0d6aa;
+  text-shadow:0 1px 6px rgba(0,0,0,.8);
+}
+.large-bottle span{
+  position:absolute;left:14%;right:12%;top:38%;height:30%;
+  border:1px solid rgba(239,208,160,.65);
+  background:linear-gradient(120deg,rgba(255,255,255,.1),rgba(12,7,4,.3));
+  clip-path:polygon(8% 0,100% 8%,90% 100%,0 88%);
+}
+.large-bottle.amber{background:linear-gradient(100deg,#f0c17b,#a85e2b 22%,#4b210e 68%,#e1ad67)}
+.large-bottle.smoke{background:linear-gradient(100deg,#c1a17a,#44352b 24%,#17100c 72%,#b18a5d)}
+.large-bottle.clear{background:linear-gradient(100deg,rgba(255,255,255,.62),rgba(190,148,96,.34) 28%,rgba(255,255,255,.14) 75%,rgba(255,255,255,.5))}
+.large-bottle.rose{background:linear-gradient(100deg,#f5c9ad,#b86f61 24%,#5c2e2b 70%,#edbda4)}
+.large-bottle.dark{background:linear-gradient(100deg,#c19a65,#392319 24%,#100906 72%,#b28a55)}
+@media(max-width:700px){
+  .cabinet-stage{height:340px;width:100%}
+  .cabinet{inset:5% 1% 2%;padding:12% 3% 4%}
+  .cabinet-crown{left:-8px;right:-8px}
+  .door{border-width:2px}
+  .door-inset{inset:5%}
+  .bottles{inset:21% 5% 10%;gap:1%}
+  .bottle{min-width:26px;width:72%;height:55%}
+  .large-bottle{width:116px;height:198px}
+  .large-bottle:before{left:34px;width:50px;height:39px;top:-35px}
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-label="ELORA">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0dfbd"/>
+      <stop offset=".42" stop-color="#c5a273"/>
+      <stop offset="1" stop-color="#8d6840"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#metal)" stroke="none">
+    <text x="35" y="145" font-family="Bodoni 72, Didot, 'Times New Roman', serif" font-size="154" font-weight="400" letter-spacing="12">ELORA</text>
+  </g>
+  <!-- A fine sculpted incision through the O creates the signature detail. -->
+  <path d="M458 42 C482 66 493 91 490 119 C488 135 480 149 468 160" fill="none" stroke="#21150e" stroke-width="2.4" opacity=".78"/>
+  <path d="M465 151 C493 151 517 151 543 151" fill="none" stroke="url(#metal)" stroke-width="1.5" opacity=".9"/>
+  <path d="M570 164 C630 164 687 164 748 164" fill="none" stroke="url(#metal)" stroke-width="1" opacity=".65"/>
+</svg>

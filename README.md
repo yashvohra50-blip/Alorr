@@ -1,13 +1,10 @@
-# ELORA — V3
-A static luxury fragrance website prototype.
+# ELORA — Classic Arch update
 
-## Files
-- `index.html` — page structure
-- `styles.css` — cabinet, responsive layout and immersive story scene
-- `app.js` — product selection, cart interactions and story chapter controls
+This package contains the complete static website, updated with:
+- Classic Arch cabinet: arched crown, dark walnut finish, glass-panel double doors, brass detailing and warm interior lighting.
+- Elora signature bottle: asymmetric sculptural glass silhouette and sculpted gold cap, carried through the cabinet, product detail and collection views.
+- Sculpted ELORA wordmark files and stylesheet integrated.
+- Existing product selection, story chapters, collection and bag interactions preserved.
 
-## Preview
-Open `index.html` in a browser. Keep all three files in the same folder.
-
-## GitHub Pages
-Upload/replace `index.html`, `styles.css`, and `app.js` in the repository root, then commit the changes. GitHub Pages will redeploy automatically.
+## Deploy
+Upload the contents of this folder to the root of the `main` branch used by GitHub Pages. Keep `index.html`, `styles.css`, `app.js`, `logo.css`, and `elora-wordmark.svg` together in the same folder.
