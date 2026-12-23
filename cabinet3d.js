@@ -105,9 +105,9 @@ sphere(crest,.07,brassGlow,0,0,.02,1,1,.55);
 
 // Five perfume bottles arranged in the main niche.
 const pickTargets=[];
-const bottlePositions=[[-1.02,3.88],[-.35,3.88],[.35,3.88],[1.02,3.88],[-.72,2.43],[.72,2.43]];
+const bottlePositions=[[-1.02,3.88],[-.35,3.88],[.35,3.88],[-.72,2.43],[.72,2.43]];
 for(let i=0;i<5;i++){
- const [x,y]=bottlePositions[i<3?i:i+2];
+ const [x,y]=bottlePositions[i];
  const group=new THREE.Group();group.position.set(x,y,.62);group.userData.productIndex=i;cabinet.add(group);
  const body=new THREE.Mesh(new THREE.BoxGeometry(.32,.53,.22),bottleMat);group.add(body);
  const shoulder=new THREE.Mesh(new THREE.CylinderGeometry(.09,.15,.12,8),bottleMat);shoulder.position.y=.31;group.add(shoulder);
