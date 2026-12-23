@@ -297,3 +297,26 @@
     backdrop-filter: blur(1px);
   }
 }
+
+
+/* Reopenable cabinet + compact top-right shopping bag */
+.close-button{min-width:142px}
+.bag-panel{
+  position:fixed;z-index:20;top:76px;right:5.5vw;width:min(340px,calc(100vw - 32px));
+  padding:20px;background:rgba(19,13,9,.97);border:1px solid rgba(185,149,98,.42);
+  box-shadow:0 18px 55px rgba(0,0,0,.55);backdrop-filter:blur(18px);
+  opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .28s,transform .28s,visibility .28s;
+}
+.bag-panel.visible{opacity:1;visibility:visible;transform:translateY(0)}
+.bag-panel-head,.bag-panel-foot{display:flex;align-items:center;justify-content:space-between}
+.bag-panel-head{font-size:9px;letter-spacing:.22em;color:var(--gold);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.bag-panel-head button{border:0;background:none;color:var(--cream);font-size:21px;cursor:pointer}
+.bag-items{max-height:260px;overflow:auto}
+.bag-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 0;border-bottom:1px solid rgba(185,149,98,.13);color:var(--cream)}
+.bag-item b{display:block;font:400 17px 'Cormorant Garamond',serif}
+.bag-item small{display:block;margin-top:4px;font:8px 'DM Sans',sans-serif;letter-spacing:.12em;color:#9f8b74}
+.bag-item>span{font:11px 'DM Sans',sans-serif;color:var(--gold)}
+.bag-empty{padding:18px 0;color:#b6a48e;font:italic 16px 'Cormorant Garamond',serif}
+.bag-panel-foot{padding-top:14px;border-top:1px solid var(--line);font:9px 'DM Sans',sans-serif;letter-spacing:.12em;color:var(--gold)}
+@media(max-width:700px){.topbar{padding:0 18px}.top-actions{gap:15px}.close-button{min-width:0;padding:10px}.bag-panel{right:16px;top:72px}}
