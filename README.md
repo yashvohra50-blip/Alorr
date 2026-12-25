@@ -1,10 +1,22 @@
-# ELORA — Classic Arch update
+# ELORA — Next.js foundation
 
-This package contains the complete static website, updated with:
-- Classic Arch cabinet: arched crown, dark walnut finish, glass-panel double doors, brass detailing and warm interior lighting.
-- Elora signature bottle: asymmetric sculptural glass silhouette and sculpted gold cap, carried through the cabinet, product detail and collection views.
-- Sculpted ELORA wordmark files and stylesheet integrated.
-- Existing product selection, story chapters, collection and bag interactions preserved.
+This repository now includes a Next.js App Router frontend for Vercel.
+
+## Stack
+- Next.js + React + TypeScript
+- Three.js (bundled as a dependency and mounted through `app/CabinetScene.tsx`)
+- Clerk authentication and Razorpay payments are reserved for the point when account and checkout flows are implemented.
+- Vercel deployment target
+
+## Local development
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
 
 ## Deploy
-Upload the contents of this folder to the root of the `main` branch used by GitHub Pages. Keep `index.html`, `styles.css`, `app.js`, `logo.css`, and `elora-wordmark.svg` together in the same folder.
+Import this GitHub repository into Vercel. Vercel should detect Next.js automatically; use the repository root as the project root and the default build command.
+
+The original static GitHub Pages files are retained while the Next.js frontend is introduced, so the existing published GitHub Pages site remains separate from the new Vercel deployment.
