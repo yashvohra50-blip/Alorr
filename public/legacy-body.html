@@ -1,0 +1,96 @@
+
+  <div class="intro" id="intro" aria-label="Elora introduction">
+    <div class="intro-mark">✳</div>
+    <div class="intro-word">ELORA</div>
+    <div class="intro-sub">F R A G R A N C E S</div>
+  </div>
+
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Elora home">ELORA<span>®</span></a>
+    <div class="top-actions">
+      <button class="cart-button" id="cartButton" aria-label="Shopping bag"><span class="bag-icon">▱</span><span class="cart-count" id="cartCount">0</span></button>
+      <button class="close-button" id="closeCabinet" aria-expanded="false">Close cabinet <span>×</span></button>
+    </div>
+  </header>
+
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE HOUSE OF ELORA</p>
+        <h1>A world of scent,<br><em>waiting to be discovered.</em></h1>
+        <p class="hero-note">Enter the cabinet. Find the fragrance that feels like you.</p>
+      </div>
+
+      <div class="cabinet-stage" id="cabinetStage">
+        <div class="cabinet-glow"></div>
+        <div class="cabinet">
+          <div class="cabinet-crown"></div>
+          <div class="cabinet-interior">
+            <div class="back-panel"></div>
+            <div class="top-light"></div>
+            <div class="shelf shelf-top"></div>
+            <div class="shelf shelf-bottom"></div>
+            <div class="bottles" id="bottles">
+              <button class="bottle-wrap" data-product="0" aria-label="Explore perfume one"><span class="bottle bottle-amber"><i></i></span><span class="bottle-name">No. 01</span></button>
+              <button class="bottle-wrap" data-product="1" aria-label="Explore perfume two"><span class="bottle bottle-smoke"><i></i></span><span class="bottle-name">No. 02</span></button>
+              <button class="bottle-wrap featured" data-product="2" aria-label="Explore perfume three"><span class="bottle bottle-clear"><i></i></span><span class="bottle-name">No. 03</span></button>
+              <button class="bottle-wrap" data-product="3" aria-label="Explore perfume four"><span class="bottle bottle-rose"><i></i></span><span class="bottle-name">No. 04</span></button>
+              <button class="bottle-wrap" data-product="4" aria-label="Explore perfume five"><span class="bottle bottle-dark"><i></i></span><span class="bottle-name">No. 05</span></button>
+            </div>
+            <div class="cabinet-plinth"></div>
+          </div>
+          <div class="door door-left"><div class="door-inset"><div class="door-panel"></div><div class="door-handle"></div></div></div>
+          <div class="door door-right"><div class="door-inset"><div class="door-panel"></div><div class="door-handle"></div></div></div>
+          <div class="cabinet-base"></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span class="side-note">CRAFTED TO BE REMEMBERED</span>
+        <button class="discover-button" id="discoverButton"><span>DISCOVER THE COLLECTION</span><b>↓</b></button>
+        <span class="side-note right-note">SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-shell">
+        <div class="story-visual" id="storyVisual" data-scene="origin" aria-label="Full-screen animated fragrance story scene">
+          <div class="scene-grain"></div>
+          <div class="scene-orbit orbit-one"></div><div class="scene-orbit orbit-two"></div>
+          <div class="scene-object object-main"><span></span></div>
+          <div class="scene-object object-small"><span></span></div>
+          <div class="scene-caption"><span>ELORA — THE MAKING OF A SCENT</span><b id="sceneCounter">01 / 04</b></div>
+        </div>
+        <aside class="story-rail">
+          <p class="eyebrow">BEHIND THE FRAGRANCE · NO. <span id="storyNumber">03</span></p>
+          <p class="rail-kicker">A FRAGRANCE, FROM FIRST THOUGHT TO FINAL FORM</p>
+          <h2 id="storyTitle">The <em>origin.</em></h2>
+          <p class="rail-description" id="storyDescription">Every fragrance begins with a feeling — a place, a memory, a moment worth keeping.</p>
+          <div class="story-progress"><span id="storyProgress"></span></div>
+          <nav class="story-steps" id="storySteps" aria-label="Fragrance creation steps">
+            <button class="story-step active" data-step="0"><span>01</span><span><b>The Origin</b><small>Where every story begins</small></span><i>↗</i></button>
+            <button class="story-step" data-step="1"><span>02</span><span><b>The Palette</b><small>Gathering the notes</small></span><i>↗</i></button>
+            <button class="story-step" data-step="2"><span>03</span><span><b>The Composition</b><small>Finding the harmony</small></span><i>↗</i></button>
+            <button class="story-step" data-step="3"><span>04</span><span><b>The Finish</b><small>The final expression</small></span><i>↗</i></button>
+          </nav>
+          <div class="rail-footer"><span>SCROLL TO MOVE THROUGH THE STORY</span><a href="#collection">EXPLORE COLLECTION ↓</a></div>
+        </aside>
+      </div>
+    </section>
+    <section class="collection" id="collection">
+      <div class="section-heading"><p class="eyebrow">THE ELORA COLLECTION</p><h2>Find your <em>signature.</em></h2><p>Five expressions. Five different worlds.</p></div>
+      <div class="collection-grid" id="collectionGrid"></div>
+    </section>
+    <footer><span class="footer-logo">ELORA</span><span>THE ART OF SCENT</span><span>© 2026 ELORA FRAGRANCES</span></footer>
+  </main>
+
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="product-card">
+      <button class="modal-close" id="modalClose" aria-label="Close product details">×</button>
+      <div class="product-visual" id="productVisual"><div class="large-bottle"><span></span></div></div>
+      <div class="product-info"><p class="eyebrow" id="productNumber">ELORA — NO. 03</p><h2 id="productName">Serein</h2><p class="product-description" id="productDescription">A quiet warmth, softened by light.</p><div class="product-meta"><span id="productNotes">Amber · Iris · Woods</span><strong id="productPrice">₹4,800</strong></div><button class="add-button" id="addToCart">ADD TO BAG <span>＋</span></button><button class="story-link" id="storyLink">DISCOVER HOW IT IS MADE <span>↓</span></button></div>
+    </article>
+  </div>
+  <div class="toast" id="toast">Added to your bag</div>
